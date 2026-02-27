@@ -1,0 +1,3 @@
+/home/npc/Desktop/beta_cell_M/build/CMakeFiles/beta_cell_sim.dir
+/home/npc/Desktop/beta_cell_M/build/CMakeFiles/edit_cache.dir
+/home/npc/Desktop/beta_cell_M/build/CMakeFiles/rebuild_cache.dir

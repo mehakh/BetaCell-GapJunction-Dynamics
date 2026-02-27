@@ -1,0 +1,1 @@
+-I/home/npc/Desktop/beta_cell_M -isystem /usr/include/vtk -isystem /usr/include/vtk/token -isystem /usr/include/vtk/vtkkissfft -isystem /usr/include/freetype2 -isystem /usr/include/vtk/vtkglad
